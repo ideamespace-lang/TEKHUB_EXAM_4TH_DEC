@@ -26,6 +26,11 @@
   padding: 1rem;
   background-color: #101518;
 }
+
+.nav a {
+  text-decoration: none;
+  color: #f8f8f8;
+}
 .hamburger {
   display: none;
   background: none;
@@ -64,7 +69,6 @@
     display: flex;
   }
 
-  /* animate into an X */
   .hamburger.active span:nth-child(1) {
     transform: translateY(8px) rotate(45deg);
   }

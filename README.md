@@ -1,7 +1,7 @@
 NAME: MBAH CHIAGOZIE EMMANUEL
 DATE: 4/12/20206
 
-# [Project Name]
+# [FREQUENCY]
 
 **Candidate:** MBAH CHIAGOZIE EMMANUEL
 **Date:** 4 December 2026
@@ -23,5 +23,5 @@ No build step or package installation is required.
 
 ## Incomplete Requirements and Known Limitations
 
-- [List any unfinished requirement, or write "None identified".]
-- [List any known bug or limitation.]
+- [i couldn't do the add cart button".]
+- [i couldn't finish up because the design is complicated.]
