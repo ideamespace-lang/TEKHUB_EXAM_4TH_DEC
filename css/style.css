@@ -55,6 +55,13 @@
   .hamburger {
     display: block;
   }
+
+  .hamburger span {
+    background-color: #f8f8f8;
+  }
+  .nav a {
+    color: #101518;
+  }
   .menu {
     display: none;
     position: absolute;
